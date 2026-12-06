@@ -4,12 +4,12 @@ import entity.Schedule;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 
-import use_case.ScheduleDataAccessInterface;
-import use_case.use_case4_edit_events.EditEventsInputData;
-import use_case.use_case4_edit_events.EditEventsInteractor;
-import use_case.use_case4_edit_events.EditEventsOutputBoundary;
-import use_case.use_case4_edit_events.EditEventsOutputData;
-import use_case.use_case4_edit_events.EventData;
+import usecase.ScheduleDataAccessInterface;
+import usecase.editevents.EditEventsInputData;
+import usecase.editevents.EditEventsInteractor;
+import usecase.editevents.EditEventsOutputBoundary;
+import usecase.editevents.EditEventsOutputData;
+import usecase.editevents.EventData;
 
 import java.time.DayOfWeek;
 import java.time.LocalDateTime;
